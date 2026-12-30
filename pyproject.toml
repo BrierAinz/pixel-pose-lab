@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pixel-pose-lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/BrierAinz/pixel-pose-lab"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+py-modules = ["body", "draw", "gallery", "hand", "poses"]
